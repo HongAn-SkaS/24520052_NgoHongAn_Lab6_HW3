@@ -17,7 +17,6 @@
     "@sentry/react": "^11.29.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "web-vitals": "^6.2.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
