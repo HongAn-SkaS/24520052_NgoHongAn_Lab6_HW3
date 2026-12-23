@@ -1,0 +1,1 @@
+globalIgnores(['dist']) → globalIgnores(['dist', 'playwright-report', 'test-results']).
